@@ -1,7 +1,7 @@
     <?php
-         $servername = "us-cdbr-iron-east-01.cleardb.net";
-         $username = "b7fa0a4d83edc7";
-         $password = "629e0b8b";
+         $servername = "us-******";
+         $username = "*******";
+         $password = "*******";
          $db = "heroku_c46884f290c3951";
 
          $conn = mysql_connect($servername, $username, $password);
